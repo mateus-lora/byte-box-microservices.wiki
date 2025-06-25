@@ -19,4 +19,4 @@ A interface do usuário foi desenvolvida para ser agradável, minimalista e intu
 
 ## Disponibilidade
 
-As atualizações do sistema ocorrem sem impactar o uso dos usuários. Além disso, o backup dos dados é realizado automaticamente a cada 24 horas.
+As atualizações do sistema são implementadas de forma transparente, garantindo que a disponibilidade do Byte Box não seja comprometida e que os usuários possam continuar suas atividades sem interrupções. Para assegurar a integridade dos dados, é realizado constantemente backup dos dados.
